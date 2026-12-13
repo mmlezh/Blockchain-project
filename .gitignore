@@ -1,0 +1,13 @@
+/archive/
+/.venv/
+.env
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+/report/*.aux
+/report/*.log
+/report/*.out
+/report/*.fls
+/report/*.fdb_latexmk
+/report/*.synctex.gz

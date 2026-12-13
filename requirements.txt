@@ -1,0 +1,7 @@
+# Python 3.12
+fractal-defi @ https://github.com/Logarithm-Labs/fractal-defi/archive/5a2812054f9fba669c6c829f9d8b4b9ed7cc0586.zip#sha256=d3de2984e1403384d55100adb528d29fd80a34c59580f4d63bfae1c7010fb776
+numpy==2.5.5
+pandas==3.1.2
+matplotlib==3.11.2
+ipykernel==7.4.0
+nbclient==0.11.0
